@@ -21,6 +21,7 @@ end
 
 function visitor_e:OnOrbImpact(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local caster = params.attacker
     local target = params.target
     if not caster or caster:IsNull() or not target or target:IsNull() or not target:IsAlive() then return end

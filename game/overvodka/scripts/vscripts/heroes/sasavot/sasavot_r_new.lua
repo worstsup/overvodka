@@ -134,6 +134,7 @@ function modifier_sasavot_r_new_secondary_self:DeclareFunctions()
 end
 
 function modifier_sasavot_r_new_secondary_self:GetModifierPreAttack_CriticalStrike( params )
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if IsServer() and IsValid(params.target, self:GetAbility()) then
 		local mark = params.target:FindModifierByNameAndCaster("modifier_sasavot_r_new_secondary", self:GetParent())
 		if IsValid(mark) then

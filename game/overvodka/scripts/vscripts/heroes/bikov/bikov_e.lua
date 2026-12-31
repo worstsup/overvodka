@@ -48,6 +48,7 @@ end
 
 function bikov_e:OnOrbImpact(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     if not params then return end
 
     local caster = self:GetCaster()

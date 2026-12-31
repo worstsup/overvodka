@@ -25,6 +25,7 @@ function modifier_misolo_shard:DeclareFunctions()
 end
 
 function modifier_misolo_shard:OnAttackLanded(params)
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     if not IsServer() then
         return
     end

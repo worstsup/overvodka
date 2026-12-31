@@ -190,6 +190,7 @@ end
 
 function modifier_silvername_q_facet_2_murloc:OnAttackLanded(event)
     if not IsServer() then return end
+    if event.target and not event.target.IsBuilding then return end -- an item on the ground
     if event.attacker ~= self.parent then return end
     if not self.ability or self.ability:IsNull() then return end
 

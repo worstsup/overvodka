@@ -108,6 +108,7 @@ end
 
 function modifier_chara_ultimate:GetModifierProcAttack_Feedback( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if not self.parent or self.parent:IsNull() then return end
 	if not params or params.attacker ~= self.parent then return end
 	local target = params.target

@@ -2214,6 +2214,7 @@ function modifier_dvoreckov_eee:OnAttack( params )
 end
 
 function modifier_dvoreckov_eee:OnAttackLanded( params )
+	if params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if not IsServer() or params.attacker ~= self:GetParent() then return end
 	if self.records[params.record] then
 		params.target:AddNewModifier(self:GetParent(), self.ability, "modifier_dvoreckov_eee_debuff", { duration = self.slow * (1 - params.target:GetStatusResistance()) })

@@ -61,6 +61,7 @@ end
 
 function modifier_peacemaker_deagle:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local attacker = params.attacker
     local target = params.target
     if attacker ~= self:GetParent() then return end

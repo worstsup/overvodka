@@ -219,6 +219,7 @@ end
 
 function modifier_bratishkin_q_knight:OnAttackLanded(keys)
     if not IsServer() then return end
+    if keys.target and not keys.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     if not parent or parent:IsNull() then return end
     if keys.attacker ~= parent then return end
@@ -324,6 +325,7 @@ end
 
 function modifier_bratishkin_q_base:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     local ability = self:GetAbility()
     if not parent or parent:IsNull() or not ability or ability:IsNull() then return end

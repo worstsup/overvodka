@@ -91,6 +91,7 @@ end
 
 function modifier_peacemaker_scepter_handler:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
 
     local parent = self:GetParent()
     if not parent or parent:IsNull() then return end

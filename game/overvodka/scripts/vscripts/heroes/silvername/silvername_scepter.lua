@@ -286,6 +286,7 @@ end
 
 function modifier_silvername_garr:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
 
     local parent  = self:GetParent()
     local ability = self:GetAbility()

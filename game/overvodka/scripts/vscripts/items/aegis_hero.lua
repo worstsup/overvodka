@@ -44,7 +44,7 @@ end
 function modifier_item_aegis_hero:OnAttack(params)
 	if not IsServer() then return end
 	if params.attacker ~= self:GetParent() then return end
-	if params.target:IsWard() then return end
+	if not params.target or params.target:IsNull() or not params.target.IsWard or params.target:IsWard() then return end
 	if params.target:IsBuilding() then return end
 	if self:GetParent():FindAllModifiersByName("modifier_item_aegis_hero")[1] ~= self then return end
 	if RollPercentage( self:GetAbility():GetSpecialValueFor("minibash_chance") ) then
@@ -57,7 +57,7 @@ end
 function modifier_item_aegis_hero:OnAttackLanded(params)
 	if not IsServer() then return end
 	if params.attacker ~= self:GetParent() then return end
-	if params.target:IsWard() then return end
+	if not params.target or params.target:IsNull() or not params.target.IsWard or params.target:IsWard() then return end
 	if params.target:IsBuilding() then return end
 	if self:GetParent():FindAllModifiersByName("modifier_item_aegis_hero")[1] ~= self then return end
 	if not params.attacker:IsIllusion() and self.critProc then

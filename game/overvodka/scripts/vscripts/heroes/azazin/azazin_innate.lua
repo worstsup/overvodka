@@ -37,6 +37,7 @@ end
 
 function modifier_azazin_innate:GetModifierProcAttack_BonusDamage_Physical( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	local parent = self:GetParent()
 	if not parent or parent:IsNull() or parent:PassivesDisabled() then return end
 	local target = params.target

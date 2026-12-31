@@ -144,9 +144,69 @@ function GetChatHeroPlayers() {
         const image = GetHeroPickPortraitImage(heroName, playerID, GetHeroDefaultPortraitImage(heroName));
         if (image.indexOf("/unassigned.png") !== -1) continue;
         const name = info.player_name.replace(/\s+/g, " ").trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        players.push({ image: image, header: new RegExp("^(?:\\s*\\[[^\\]]*\\])*\\s*" + name + "(?:\\s*\\[[^\\]]*\\])*\\s*:") });
+        players.push({ image: image, name: info.player_name.replace(/\s+/g, " ").trim(), header: new RegExp("^(?:\\s*\\[[^\\]]*\\])*\\s*" + name + "(?:\\s*\\[[^\\]]*\\])*\\s*:") });
     }
     return players;
+}
+
+// Lines of the game itself ("X bought Y", "X killed Y") have no sender, there every hero icon stands before a player name.
+// Returns the images in the order of the names, or null if it is not clear which icon belongs to whom.
+function GetIconsByNames(text, count, players) {
+    const found = [];
+    let rest = text;
+    for (const player of players.slice().sort((a, b) => b.name.length - a.name.length)) {
+        if (!player.name) continue;
+        if (players.some(other => other !== player && other.name === player.name)) return null;
+        for (let at = rest.indexOf(player.name); at !== -1; at = rest.indexOf(player.name)) {
+            found.push({ at: at, image: player.image });
+            rest = rest.substring(0, at) + "\uFFFC".repeat(player.name.length) + rest.substring(at + player.name.length);
+        }
+    }
+    if (found.length !== count) return null;
+    return found.sort((a, b) => a.at - b.at).map(item => item.image);
+}
+
+function SetIconsByNames(label, iconClass, players) {
+    const text = label.text;
+    const icons = label.FindChildrenWithClassTraverse(iconClass);
+    if (!text || !icons.length) return;
+    const images = GetIconsByNames(text.replace(/\s+/g, " "), icons.length, players);
+    if (!images) return;
+    icons.forEach((icon, index) => icon.SetImage(images[index]));
+    label._ovk_chat_icons = { text: text, image: icons[0] };
+}
+
+function UpdateCombatEventHeroIcons() {
+    const toasts = DotaHUDPanel.FindChildTraverse("ToastManager");
+    if (!toasts) return;
+    let players;
+    for (const row of toasts.Children()) {
+        const label = row.FindChildTraverse("EventLabel");
+        if (!label) continue;
+        const previous = label._ovk_chat_icons;
+        if (previous && previous.text === label.text && previous.image && previous.image.IsValid()) continue;
+        if (!players) players = GetChatHeroPlayers();
+        SetIconsByNames(label, "CombatEventHeroIcon", players);
+    }
+}
+
+// The rows on the right side ("hero > gold > item") show the picture of the original hero.
+function UpdatePurchaseHeroImages() {
+    const toasts = DotaHUDPanel.FindChildTraverse("SpectatorToastManager");
+    if (!toasts) return;
+    for (const row of toasts.Children()) {
+        const image = row.FindChildTraverse("HeroImage");
+        if (!image || !image.heroname) continue;
+        const heroName = image.heroname.indexOf("npc_dota_hero_") === 0 ? image.heroname : "npc_dota_hero_" + image.heroname;
+        if (image._ovk_purchase_hero === heroName) continue;
+        const owner = Game.GetAllPlayerIDs().find(id => Players.GetPlayerSelectedHero(id) === heroName);
+        const picture = GetHeroPickPortraitImage(heroName, owner === undefined ? -1 : owner, GetHeroDefaultPortraitImage(heroName));
+        if (picture.indexOf("/unassigned.png") !== -1) continue;
+        // The game can load its own picture later than this, so ours lies above it in a separate panel.
+        const cover = image.FindChildTraverse("OvkPurchaseHeroImage") || $.CreatePanel("Image", image, "OvkPurchaseHeroImage", { style: "width: 100%; height: 100%;", scaling: "stretch-to-cover-preserve-aspect" });
+        cover.SetImage(picture);
+        image._ovk_purchase_hero = heroName;
+    }
 }
 
 function UpdateChatHeroIcons() {
@@ -170,6 +230,7 @@ function UpdateChatHeroIcons() {
         if (!players) players = GetChatHeroPlayers();
         const header = text.replace(/\uFFFC/g, "").replace(/\s+/g, " ").trim();
         const matches = players.filter(player => player.header.test(header));
+        if (matches.length === 0 && header.indexOf(":") === -1) SetIconsByNames(line, "HeroIcon", players);
         if (matches.length !== 1) continue;
         image.SetImage(matches[0].image);
         line._ovk_chat_icons = { text: text, image: image };
@@ -183,6 +244,8 @@ function StartChatHeroIcons() {
     const tick = () => {
         if (!owner.IsValid() || owner._ovk_chat_generation !== generation) return;
         UpdateChatHeroIcons();
+        UpdateCombatEventHeroIcons();
+        UpdatePurchaseHeroImages();
         // Native chat does not expose every kind of new line as a game event.
         // One HUD-owned scan skips completed labels, instead of a retry chain per message.
         $.Schedule(0.06, tick);

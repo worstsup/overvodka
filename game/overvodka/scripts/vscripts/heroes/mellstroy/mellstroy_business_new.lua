@@ -28,6 +28,7 @@ end
 
 function mellstroy_business_new:OnOrbImpact( params )
 	if not IsServer() then return end
+	if params.target and not params.target.IsBuilding then return end -- an item on the ground
 	local caster = self:GetCaster()
 	if not caster or caster:IsNull() or caster:PassivesDisabled() then return end
 	if not params or not params.target or params.target:IsNull() or not params.target:IsAlive() then return end

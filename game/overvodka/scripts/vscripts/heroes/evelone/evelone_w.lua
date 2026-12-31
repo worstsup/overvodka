@@ -144,6 +144,7 @@ function modifier_evelone_w_smoke_buff:GetModifierMiss_Percentage()
 end
 
 function modifier_evelone_w_smoke_buff:GetModifierPreAttack_CriticalStrike(params)
+    if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
     if IsServer() then
         if not params or not params.target or params.target:IsNull() then return end
         local parent = self:GetParent()
@@ -164,6 +165,7 @@ function modifier_evelone_w_smoke_buff:GetModifierPreAttack_CriticalStrike(param
 end
 
 function modifier_evelone_w_smoke_buff:GetModifierProcAttack_Feedback( params )
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if IsServer() then
 		if not params or not self.records or not self.records[params.record] then return end
 		self.records[params.record] = nil

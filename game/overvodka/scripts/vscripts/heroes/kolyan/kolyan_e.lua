@@ -55,6 +55,7 @@ end
 
 function modifier_kolyan_e:GetModifierProcAttack_Feedback( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	local parent = self:GetParent()
 	local ability = self:GetAbility()
 	if not parent or parent:IsNull() or not ability or ability:IsNull() then return end

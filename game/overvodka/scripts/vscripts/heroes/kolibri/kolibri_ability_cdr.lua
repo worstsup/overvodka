@@ -97,6 +97,7 @@ end
 
 function modifier_kolibri_ability_cdr:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
 
     local parent = self.parent
     if not parent or parent:IsNull() then return end

@@ -99,6 +99,7 @@ end
 
 function modifier_eldzhey_e:OnAttackLanded(params)
 	if not IsServer() then return end
+	if params.target and not params.target.IsBuilding then return end -- an item on the ground
 	local parent = self:GetParent()
 	if not parent or parent:IsNull() or params.attacker ~= parent then return end
 	local target = params.target

@@ -190,6 +190,7 @@ end
 
 function modifier_silvername_e_facet_2_buff:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
 
     local parent  = self:GetParent()
     if params.attacker ~= parent then
@@ -232,6 +233,7 @@ end
 
 function modifier_silvername_e_facet_2_double:OnAttack(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     if not parent or parent:IsNull() then return end
     if params.attacker == parent then

@@ -26,6 +26,7 @@ function arsen_baza:OnOrbImpact( params )
 	if not IsServer() then return end
 	local caster = self:GetCaster()
 	local target = params and params.target
+	if target and not target.IsBuilding then return end -- an item on the ground
 	if not caster or caster:IsNull() or not target or target:IsNull() or not target:IsAlive() then return end
 	if target:IsBuilding() or target:IsOther() or target:IsMagicImmune() then return end
 

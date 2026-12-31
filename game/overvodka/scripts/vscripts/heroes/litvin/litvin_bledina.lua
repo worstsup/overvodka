@@ -164,6 +164,7 @@ end
 
 function modifier_litvin_bledina:GetModifierProcAttack_Feedback( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	local parent = self:GetParent()
 	if not parent or parent:IsNull() then return end
 	if not params or not params.target or params.target:IsNull() then return end

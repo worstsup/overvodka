@@ -150,6 +150,19 @@ function DebugPanel:ResolveSpawnFacet(kv, heroName, action)
 	return false
 end
 
+-- a hero nobody picked at the start is not loaded, and without his model he is invisible.
+-- so load him first; if the engine never answers, go on after a few seconds anyway
+function DebugPanel:LoadHero(heroName, playerID, callback)
+	local done = false
+	local function Finish()
+		if done then return end
+		done = true
+		callback()
+	end
+	PrecacheUnitByNameAsync(heroName, Finish, playerID)
+	Timers:CreateTimer(8, Finish)
+end
+
 function DebugPanel:OnSetHeroRequest(kv)
 	local playerID = kv.PlayerID
 	if not DebugPanel:IsPlayerAllowedToExecuteCommand(playerID) then return end
@@ -162,6 +175,17 @@ function DebugPanel:OnSetHeroRequest(kv)
 
 	local ready, facetName = DebugPanel:ResolveSpawnFacet(kv, hero, "hero")
 	if not ready then return end
+	-- several clicks while a hero is loading: only the last one counts
+	DebugPanel._heroRequest = DebugPanel._heroRequest or {}
+	local request = (DebugPanel._heroRequest[playerID] or 0) + 1
+	DebugPanel._heroRequest[playerID] = request
+	DebugPanel:LoadHero(hero, playerID, function()
+		if DebugPanel._heroRequest[playerID] ~= request or not PlayerResource:GetPlayer(playerID) then return end
+		DebugPanel:SetHero(playerID, kv.id, hero, facetName)
+	end)
+end
+
+function DebugPanel:SetHero(playerID, heroID, hero, facetName)
 	local previousSelection = OvervodkaFacets and OvervodkaFacets.playerSelections[playerID]
 	if facetName then
 		OvervodkaFacets.playerSelections[playerID] = {heroName = hero, facetName = facetName}
@@ -176,7 +200,7 @@ function DebugPanel:OnSetHeroRequest(kv)
 		end
 		OvervodkaFacets:PublishPlayerState(playerID)
 	end
-	DebugPanel:SendSetHeroResponse(playerID, kv.id)
+	DebugPanel:SendSetHeroResponse(playerID, heroID)
 end
 
 function DebugPanel:SendSetHeroResponse(playerID, id)
@@ -348,8 +372,14 @@ function DebugPanel:OnCreateBotRequest(kv)
 	local ready, facetName = DebugPanel:ResolveSpawnFacet(kv, heroName, "bot")
 	if not ready then return end
 
+	DebugPanel:LoadHero(heroName, playerID, function()
+		DebugPanel:CreateBot(playerID, heroName, Team, facetName)
+	end)
+end
+
+function DebugPanel:CreateBot(playerID, heroName, Team, facetName)
 	local playerHero = PlayerResource:GetSelectedHeroEntity(playerID)
-	if playerHero then
+	if playerHero and playerHero:GetPlayerOwner() then
 		local position = playerHero:GetAbsOrigin()
 		DebugCreateHeroWithVariant( playerHero:GetPlayerOwner(), heroName, 1, Team, false, function (bot)
 			if not IsValid(bot) then return end

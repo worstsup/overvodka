@@ -1,0 +1,267 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	"artur_taxi" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_taxi.vsnd",
+		]
+		volume = "2.000000"
+		pitch_rand_min = "-0.030000"
+		pitch_rand_max = "0.030000"
+		pitch = "1.000000"
+		soundlevel = "85.000000"
+		distance_max = "3000.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.4
+	}
+	"artur_taxi_hit" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_taxi_hit.vsnd",
+		]
+		volume = "1.800000"
+		pitch_rand_min = "-0.030000"
+		pitch_rand_max = "0.030000"
+		pitch = "1.000000"
+		soundlevel = "85.000000"
+		distance_max = "3000.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.6
+	}
+	"artur_book" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_book.vsnd",
+		]
+		volume = "1.200000"
+		pitch_rand_min = "-0.030000"
+		pitch_rand_max = "0.030000"
+		pitch = "1.000000"
+		soundlevel = "85.000000"
+		distance_max = "3000.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.32
+	}
+	"artur_book_hit" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_book_hit.vsnd",
+		]
+		volume = "1.400000"
+		pitch_rand_min = "-0.030000"
+		pitch_rand_max = "0.030000"
+		pitch = "1.000000"
+		soundlevel = "85.000000"
+		distance_max = "3000.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.35
+	}
+	"artur_wrong" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_wrong.vsnd",
+		]
+		volume = "1.200000"
+		pitch_rand_min = "-0.030000"
+		pitch_rand_max = "0.030000"
+		pitch = "1.000000"
+		soundlevel = "85.000000"
+		distance_max = "3000.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.62
+	}
+	"artur_taxi_voice" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_w1.vsnd",
+			"sounds/abilities/artur_v_w2.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 2.65
+	}
+	"artur_book_voice" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_e1.vsnd",
+		]
+		volume = "3.000000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 3.0
+	}
+	"artur_kill" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_kill1.vsnd",
+			"sounds/abilities/artur_v_kill2.vsnd",
+		]
+		volume = "3.000000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.15
+	}
+	"artur_death" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_death1.vsnd",
+		]
+		volume = "3.000000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.68
+	}
+	"artur_ask" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_ask.vsnd",
+		]
+		volume = "3.600000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 2.04
+	}
+	"artur_name" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_name.vsnd",
+		]
+		volume = "4.000000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.95
+	}
+	"artur_q_1" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_q1.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 2.69
+	}
+	"artur_q_2" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_q2.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 2.15
+	}
+	"artur_q_3" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_q3.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 4.06
+	}
+	"artur_q_4" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_q4.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.8
+	}
+	"artur_q_5" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_q5.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.83
+	}
+	"artur_q_6" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_v_q6.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 2.2
+	}
+	"artur_music" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/artur_music.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "85.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 20.08
+	}
+}

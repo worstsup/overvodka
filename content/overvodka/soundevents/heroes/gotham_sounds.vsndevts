@@ -1,0 +1,227 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	"gotham_attack" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_attack.vsnd",
+		]
+		volume = "1.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.3
+	}
+	"gotham_blunder" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_blunder.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.0
+	}
+	"gotham_board" =
+	{
+		type = "dota_src1_2d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_board.vsnd",
+		]
+		volume = "2.000000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.3
+	}
+	"gotham_brilliant" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_brilliant.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.9
+	}
+	"gotham_death" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_death.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.3
+	}
+	"gotham_edit" =
+	{
+		type = "dota_src1_2d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_edit.vsnd",
+		]
+		volume = "3.000000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 19.0
+	}
+	"gotham_kill" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_kill.vsnd",
+		]
+		volume = "1.800000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.35
+	}
+	"gotham_mark" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_mark.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.7
+	}
+	"gotham_move" =
+	{
+		type = "dota_src1_2d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_move.vsnd",
+		]
+		volume = "2.000000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.35
+	}
+	"gotham_piece_hit" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_piece_hit.vsnd",
+		]
+		volume = "1.500000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.35
+	}
+	"gotham_promote" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_promote.vsnd",
+		]
+		volume = "1.800000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.1
+	}
+	"gotham_rook" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_rook.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.5
+	}
+	"gotham_rook_break" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_rook_break.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.7
+	}
+	"gotham_rook_hit" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_rook_hit.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.9
+	}
+	"gotham_think" =
+	{
+		type = "dota_src1_2d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_think.vsnd",
+		]
+		volume = "1.300000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 20.6
+	}
+	"gotham_wrong" =
+	{
+		type = "dota_src1_2d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_wrong.vsnd",
+		]
+		volume = "3.000000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.1
+	}
+}

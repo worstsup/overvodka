@@ -108,6 +108,7 @@ function modifier_item_drobe:GetModifierAttackRangeBonus()
 end
 
 function modifier_item_drobe:OnAttackLanded(params)
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     if params.attacker ~= self.parent then return end
     if params.target:IsWard() then return end
     if params.target:IsBuilding() then return end

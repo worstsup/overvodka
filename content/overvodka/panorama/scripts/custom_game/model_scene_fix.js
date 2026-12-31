@@ -56,6 +56,11 @@ const HEROES_TO_DELETE = [
     "npc_dota_hero_antimage",
     "npc_dota_hero_pangolier",
     "npc_dota_hero_broodmother",
+    "npc_dota_hero_sven",
+    "npc_dota_hero_silencer",
+    "npc_dota_hero_marci",
+    "npc_dota_hero_windrunner",
+    "npc_dota_hero_dark_seer",
 ]
 
 function FixModelScene() {

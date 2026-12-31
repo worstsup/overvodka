@@ -254,6 +254,7 @@ end
 
 function modifier_zhenya_r_caster:OnAttackStart( params )
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     if params.target == nil then return end
     if params.attacker ~= self:GetParent() then return end
     if params.target:IsDebuffImmune() or params.target:IsInvulnerable() or params.target:IsMagicImmune() then return end

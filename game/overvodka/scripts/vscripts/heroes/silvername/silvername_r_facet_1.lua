@@ -707,6 +707,7 @@ end
 
 function modifier_silvername_r_facet_1_soldier:OnAttackLanded(keys)
     if not IsServer() then return end
+    if keys.target and not keys.target.IsBuilding then return end -- an item on the ground
 
     if not self.parent or self.parent:IsNull() then return end
     if not self.caster or self.caster:IsNull() then return end

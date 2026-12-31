@@ -52,6 +52,7 @@ end
 
 function modifier_macan_innate:GetModifierPreAttack_CriticalStrike( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	local parent = self:GetParent()
 	if not parent or parent:IsNull() or parent:PassivesDisabled() then return end
 	local target = params.target
@@ -66,6 +67,7 @@ end
 
 function modifier_macan_innate:GetModifierProcAttack_Feedback( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if self.record and params.record == self.record then
 		self.record = nil
 		if params.target and not params.target:IsNull() then

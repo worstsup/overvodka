@@ -1,0 +1,51 @@
+<root>
+    <styles>
+        <include src="s2r://panorama/styles/dotastyles.vcss_c" />
+        <include src="file://{resources}/layout/custom_game/heroes/gotham/gotham_board.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/gotham_board.js" />
+    </scripts>
+
+    <Panel class="GothamRoot" hittest="false">
+        <Panel id="GothamCatcher" hittest="true" onactivate="" oncontextmenu="" />
+        <Panel id="GothamWindow" hittest="true" onactivate="" oncontextmenu="">
+            <Panel id="GothamHeader">
+                <Panel class="GothamTitles">
+                    <Label id="GothamTitle" text="#gotham_board_title" />
+                    <Label id="GothamHint" text="#gotham_board_hint" />
+                </Panel>
+                <Label id="GothamTime" text="" />
+            </Panel>
+            <Panel id="GothamBarBack">
+                <Panel id="GothamBar" />
+            </Panel>
+            <Panel id="GothamBoard" />
+            <Panel id="GothamFooter">
+                <Panel class="GothamTargetLine">
+                    <DOTAHeroImage id="GothamTarget" heroimagestyle="icon" />
+                    <Label id="GothamTargetName" text="" />
+                </Panel>
+                <Button id="GothamGiveUp">
+                    <Label text="#gotham_board_give_up" />
+                </Button>
+            </Panel>
+        </Panel>
+        <Panel id="GothamEdit" hittest="false" />
+
+        <Panel class="GothamPreload" hittest="false">
+            <Image src="file://{images}/custom_game/gotham/w_king.png" />
+            <Image src="file://{images}/custom_game/gotham/w_queen.png" />
+            <Image src="file://{images}/custom_game/gotham/w_rook.png" />
+            <Image src="file://{images}/custom_game/gotham/w_bishop.png" />
+            <Image src="file://{images}/custom_game/gotham/w_knight.png" />
+            <Image src="file://{images}/custom_game/gotham/w_pawn.png" />
+            <Image src="file://{images}/custom_game/gotham/b_king.png" />
+            <Image src="file://{images}/custom_game/gotham/b_queen.png" />
+            <Image src="file://{images}/custom_game/gotham/b_rook.png" />
+            <Image src="file://{images}/custom_game/gotham/b_bishop.png" />
+            <Image src="file://{images}/custom_game/gotham/b_knight.png" />
+            <Image src="file://{images}/custom_game/gotham/b_pawn.png" />
+        </Panel>
+    </Panel>
+</root>

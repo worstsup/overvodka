@@ -57,6 +57,7 @@ end
 
 function modifier_item_mask_of_quadrobe:GetModifierProcAttack_Feedback( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if params.target:GetTeamNumber()==self.parent:GetTeamNumber() then return end
 	if params.target:IsBuilding() or params.target:IsOther() then return end
 	self.attack_record = params.record

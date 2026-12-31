@@ -31,6 +31,7 @@ end
 
 function modifier_minion_slow_passive:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     if self:GetParent():PassivesDisabled() then return end
     if params.attacker ~= self:GetParent() then return end
     if params.target:IsBuilding() then return end

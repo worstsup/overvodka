@@ -1,0 +1,157 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	"ronaldo_attack" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_attack.vsnd",
+		]
+		volume = "1.400000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.26
+	}
+	"ronaldo_kick" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_kick.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.5
+	}
+	"ronaldo_ball_hit" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_ball_hit.vsnd",
+		]
+		volume = "1.800000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.3
+	}
+	"ronaldo_slide" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_slide.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.05
+	}
+	"ronaldo_fooled" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_fooled.vsnd",
+		]
+		volume = "1.400000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.35
+	}
+	"ronaldo_jump" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_jump.vsnd",
+		]
+		volume = "1.600000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 0.5
+	}
+	"ronaldo_siu" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_siu.vsnd",
+		]
+		volume = "2.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.75
+	}
+	"ronaldo_whistle" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_whistle.vsnd",
+		]
+		volume = "2.400000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.45
+	}
+	"ronaldo_shot" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_shot.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 1.7
+	}
+	"ronaldo_goal_hit" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_goal_hit.vsnd",
+		]
+		volume = "3.200000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 3.5
+	}
+	"ronaldo_goal" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_goal.vsnd",
+		]
+		volume = "2.600000"
+		pitch = "1.000000"
+		soundlevel = "90.000000"
+		distance_max = "3500.000000"
+		event_type = "1.000000"
+		vsnd_duration = 3.9
+	}
+}

@@ -74,6 +74,7 @@ end
 
 function modifier_bratishkin_r_buff:GetModifierPreAttack_CriticalStrike( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     if not parent or parent:IsNull() then return end
     if not params or not params.target or params.target:IsNull() then return end
@@ -181,6 +182,7 @@ end
 
 function modifier_bratishkin_r_shard:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     local ability = self:GetAbility()
     if not parent or parent:IsNull() or not ability or ability:IsNull() then return end

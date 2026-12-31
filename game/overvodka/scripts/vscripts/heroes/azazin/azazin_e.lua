@@ -41,6 +41,7 @@ end
 
 function modifier_azazin_e:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     if not parent or parent:IsNull() then return end
     if params.attacker ~= parent then return end
@@ -199,6 +200,7 @@ end
 
 function modifier_azazin_e_caster:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     if not parent or parent:IsNull() then return end
     if params.attacker ~= parent then return end

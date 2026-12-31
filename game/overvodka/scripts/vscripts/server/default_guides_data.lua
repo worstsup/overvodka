@@ -49,6 +49,202 @@ return {
             }
         },
     },
+    ["npc_dota_hero_dark_seer"] = {
+        source_file = "default_dark_seer.txt",
+        item_sections = {
+            {
+                key = "starting",
+                title = "#DOTA_Item_Build_Starting_Items",
+                items = {
+                    { item_name = "item_ward_observer", note = "" },
+                    { item_name = "item_boots", note = "" },
+                    { item_name = "item_magic_wand", note = "" },
+                    { item_name = "item_chapman_red", note = "" }
+                },
+            },
+            {
+                key = "early",
+                title = "#DOTA_Item_Build_Early_Game",
+                items = {
+                    { item_name = "item_balbe", note = "" },
+                    { item_name = "item_bablokrad", note = "" },
+                    { item_name = "item_hqd", note = "" },
+                    { item_name = "item_crumbl_cookie", note = "" },
+                    { item_name = "item_chapman_green", note = "" }
+                },
+            },
+            {
+                key = "core",
+                title = "#DOTA_Item_Build_Mid_Items",
+                items = {
+                    { item_name = "item_jordan", note = "" },
+                    { item_name = "item_magic_aegis", note = "" },
+                    { item_name = "item_magic_daedalus", note = "" },
+                    { item_name = "item_pasito", note = "" },
+                    { item_name = "item_suchiy", note = "" },
+                    { item_name = "item_sigma_staff", note = "" }
+                },
+            },
+            {
+                key = "luxury",
+                title = "#DOTA_Item_Build_Luxury",
+                items = {
+                    { item_name = "item_aghanims_shard", note = "" },
+                    { item_name = "item_ultimate_scepter", note = "" },
+                    { item_name = "item_derzko", note = "" },
+                    { item_name = "item_govno", note = "" },
+                    { item_name = "item_cheaters_glasses", note = "" }
+                },
+            }
+        },
+    },
+    ["npc_dota_hero_windrunner"] = {
+        source_file = "default_windrunner.txt",
+        item_sections = {
+            {
+                key = "starting",
+                title = "#DOTA_Item_Build_Starting_Items",
+                items = {
+                    { item_name = "item_ward_observer", note = "" },
+                    { item_name = "item_boots", note = "" },
+                    { item_name = "item_magic_wand", note = "" },
+                    { item_name = "item_chapman_red", note = "" }
+                },
+            },
+            {
+                key = "early",
+                title = "#DOTA_Item_Build_Early_Game",
+                items = {
+                    { item_name = "item_balbe", note = "" },
+                    { item_name = "item_bablokrad", note = "" },
+                    { item_name = "item_hqd", note = "" },
+                    { item_name = "item_crumbl_cookie", note = "" },
+                    { item_name = "item_chapman_green", note = "" }
+                },
+            },
+            {
+                key = "core",
+                title = "#DOTA_Item_Build_Mid_Items",
+                items = {
+                    { item_name = "item_jordan", note = "" },
+                    { item_name = "item_magic_aegis", note = "" },
+                    { item_name = "item_magic_daedalus", note = "" },
+                    { item_name = "item_pasito", note = "" },
+                    { item_name = "item_suchiy", note = "" },
+                    { item_name = "item_sigma_staff", note = "" }
+                },
+            },
+            {
+                key = "luxury",
+                title = "#DOTA_Item_Build_Luxury",
+                items = {
+                    { item_name = "item_aghanims_shard", note = "" },
+                    { item_name = "item_ultimate_scepter", note = "" },
+                    { item_name = "item_derzko", note = "" },
+                    { item_name = "item_govno", note = "" },
+                    { item_name = "item_cheaters_glasses", note = "" }
+                },
+            }
+        },
+    },
+    ["npc_dota_hero_marci"] = {
+        source_file = "default_marci.txt",
+        item_sections = {
+            {
+                key = "starting",
+                title = "#DOTA_Item_Build_Starting_Items",
+                items = {
+                    { item_name = "item_ward_observer", note = "" },
+                    { item_name = "item_boots", note = "" },
+                    { item_name = "item_magic_wand", note = "" },
+                    { item_name = "item_chapman_red", note = "" }
+                },
+            },
+            {
+                key = "early",
+                title = "#DOTA_Item_Build_Early_Game",
+                items = {
+                    { item_name = "item_balbe", note = "" },
+                    { item_name = "item_bablokrad", note = "" },
+                    { item_name = "item_hqd", note = "" },
+                    { item_name = "item_crumbl_cookie", note = "" },
+                    { item_name = "item_chapman_green", note = "" }
+                },
+            },
+            {
+                key = "core",
+                title = "#DOTA_Item_Build_Mid_Items",
+                items = {
+                    { item_name = "item_jordan", note = "" },
+                    { item_name = "item_magic_aegis", note = "" },
+                    { item_name = "item_magic_daedalus", note = "" },
+                    { item_name = "item_pasito", note = "" },
+                    { item_name = "item_suchiy", note = "" },
+                    { item_name = "item_sigma_staff", note = "" }
+                },
+            },
+            {
+                key = "luxury",
+                title = "#DOTA_Item_Build_Luxury",
+                items = {
+                    { item_name = "item_aghanims_shard", note = "" },
+                    { item_name = "item_ultimate_scepter", note = "" },
+                    { item_name = "item_derzko", note = "" },
+                    { item_name = "item_govno", note = "" },
+                    { item_name = "item_cheaters_glasses", note = "" }
+                },
+            }
+        },
+    },
+    ["npc_dota_hero_silencer"] = {
+        source_file = "default_silencer.txt",
+        item_sections = {
+            {
+                key = "starting",
+                title = "#DOTA_Item_Build_Starting_Items",
+                items = {
+                    { item_name = "item_ward_observer", note = "" },
+                    { item_name = "item_boots", note = "" },
+                    { item_name = "item_magic_wand", note = "" },
+                    { item_name = "item_chapman_red", note = "" }
+                },
+            },
+            {
+                key = "early",
+                title = "#DOTA_Item_Build_Early_Game",
+                items = {
+                    { item_name = "item_balbe", note = "" },
+                    { item_name = "item_bablokrad", note = "" },
+                    { item_name = "item_hqd", note = "" },
+                    { item_name = "item_crumbl_cookie", note = "" },
+                    { item_name = "item_chapman_green", note = "" }
+                },
+            },
+            {
+                key = "core",
+                title = "#DOTA_Item_Build_Mid_Items",
+                items = {
+                    { item_name = "item_jordan", note = "" },
+                    { item_name = "item_magic_aegis", note = "" },
+                    { item_name = "item_magic_daedalus", note = "" },
+                    { item_name = "item_pasito", note = "" },
+                    { item_name = "item_suchiy", note = "" },
+                    { item_name = "item_sigma_staff", note = "" }
+                },
+            },
+            {
+                key = "luxury",
+                title = "#DOTA_Item_Build_Luxury",
+                items = {
+                    { item_name = "item_aghanims_shard", note = "" },
+                    { item_name = "item_ultimate_scepter", note = "" },
+                    { item_name = "item_derzko", note = "" },
+                    { item_name = "item_govno", note = "" },
+                    { item_name = "item_cheaters_glasses", note = "" }
+                },
+            }
+        },
+    },
     ["npc_dota_hero_ancient_apparition"] = {
         source_file = "default_ancient_apparition.txt",
         item_sections = {
@@ -1027,6 +1223,55 @@ return {
     },
     ["npc_dota_hero_mars"] = {
         source_file = "default_mars.txt",
+        item_sections = {
+            {
+                key = "starting",
+                title = "#DOTA_Item_Build_Starting_Items",
+                items = {
+                    { item_name = "item_ward_observer", note = "" },
+                    { item_name = "item_boots", note = "" },
+                    { item_name = "item_magic_wand", note = "" },
+                    { item_name = "item_chapman_red", note = "" }
+                },
+            },
+            {
+                key = "early",
+                title = "#DOTA_Item_Build_Early_Game",
+                items = {
+                    { item_name = "item_balbe", note = "" },
+                    { item_name = "item_bablokrad", note = "" },
+                    { item_name = "item_hqd", note = "" },
+                    { item_name = "item_crumbl_cookie", note = "" }
+                },
+            },
+            {
+                key = "core",
+                title = "#DOTA_Item_Build_Mid_Items",
+                items = {
+                    { item_name = "item_jordan", note = "" },
+                    { item_name = "item_derzko", note = "" },
+                    { item_name = "item_oboyudno", note = "" },
+                    { item_name = "item_ultimate_scepter", note = "" },
+                    { item_name = "item_govno", note = "" },
+                    { item_name = "item_pasito", note = "" }
+                },
+            },
+            {
+                key = "luxury",
+                title = "#DOTA_Item_Build_Luxury",
+                items = {
+                    { item_name = "item_aghanims_shard", note = "" },
+                    { item_name = "item_blink", note = "" },
+                    { item_name = "item_magic_daedalus", note = "" },
+                    { item_name = "item_armature_strike", note = "" },
+                    { item_name = "item_radiance", note = "" },
+                    { item_name = "item_elixir_collector", note = "" }
+                },
+            }
+        },
+    },
+    ["npc_dota_hero_sven"] = {
+        source_file = "default_sven.txt",
         item_sections = {
             {
                 key = "starting",

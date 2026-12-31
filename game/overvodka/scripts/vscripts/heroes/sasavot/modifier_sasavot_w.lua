@@ -30,6 +30,7 @@ function modifier_sasavot_w:DeclareFunctions()
 end
 
 function modifier_sasavot_w:OnAttack( params )
+	if params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if IsServer() then
 		local pass = false
 		if params.attacker==self:GetParent() then

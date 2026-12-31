@@ -96,6 +96,7 @@ end
 
 function modifier_chef_e:OnAttackLanded(event)
     if not IsServer() then return end
+    if event.target and not event.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     local target = event.target
     local attacker = event.attacker

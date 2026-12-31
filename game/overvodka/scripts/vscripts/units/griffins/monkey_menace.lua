@@ -19,6 +19,7 @@ end
 
 function modifier_monkey_menace:OnAttackLanded(keys)
     if not IsServer() then return end
+    if keys.target and not keys.target.IsBuilding then return end -- an item on the ground
 
     local parent = self:GetParent()
     local ability = self:GetAbility()

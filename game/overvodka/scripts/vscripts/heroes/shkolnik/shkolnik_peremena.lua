@@ -82,6 +82,7 @@ end
 
 function modifier_drake_q_facet:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     if not params then return end
     local parent = self:GetParent()
     if not parent or parent:IsNull() or params.attacker ~= parent then return end

@@ -1282,6 +1282,262 @@
             }
         }
     }
+    "models/artur/artur.vmdl"
+    {
+        "PortraitLightPosition"     "8.34 -51.72 127.79"
+        "PortraitLightAngles"       "12.96 83.92 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "85"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/leshrac.vmat"
+        "PortraitBackgroundColor1"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor2"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor3"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor4"  "0.7 0.9 0.9"
+        "PortraitLightScale"        "4.100000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "325 -20 142"
+                "PortraitAngles"        "355.89 177.83 0.00"
+                "PortraitFOV"           "6"
+            }
+        }
+    }
+    "models/artur/artur_game.vmdl"
+    {
+        "PortraitLightPosition"     "8.34 -51.72 127.79"
+        "PortraitLightAngles"       "12.96 83.92 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "85"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/leshrac.vmat"
+        "PortraitBackgroundColor1"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor2"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor3"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor4"  "0.7 0.9 0.9"
+        "PortraitLightScale"        "4.100000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "325 -20 142"
+                "PortraitAngles"        "355.89 177.83 0.00"
+                "PortraitFOV"           "6"
+            }
+        }
+    }
+    "models/hasbulla/hasbulla.vmdl"
+    {
+        "PortraitLightPosition"     "80.00 -28.00 140.00"
+        "PortraitLightAngles"       "12.00 160.00 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "110"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/leshrac.vmat"
+        "PortraitBackgroundColor1"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor2"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor3"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor4"  "0.7 0.9 0.9"
+        "PortraitLightScale"        "3.200000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "325 -20 103"
+                "PortraitAngles"        "355.89 177.83 0.00"
+                "PortraitFOV"           "10"
+            }
+        }
+    }
+    "models/hasbulla/hasbulla_game.vmdl"
+    {
+        "PortraitLightPosition"     "80.00 -28.00 140.00"
+        "PortraitLightAngles"       "12.00 160.00 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "110"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/leshrac.vmat"
+        "PortraitBackgroundColor1"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor2"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor3"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor4"  "0.7 0.9 0.9"
+        "PortraitLightScale"        "3.200000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "325 -20 103"
+                "PortraitAngles"        "355.89 177.83 0.00"
+                "PortraitFOV"           "10"
+            }
+        }
+    }
+    "models/ronaldo/ronaldo.vmdl"
+    {
+        "PortraitLightPosition"     "80.00 -28.00 140.00"
+        "PortraitLightAngles"       "12.00 160.00 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "110"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/leshrac.vmat"
+        "PortraitBackgroundColor1"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor2"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor3"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor4"  "0.7 0.9 0.9"
+        "PortraitLightScale"        "3.200000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "325 -20 138"
+                "PortraitAngles"        "355.89 177.83 0.00"
+                "PortraitFOV"           "10"
+            }
+        }
+    }
+    "models/ronaldo/ronaldo_game.vmdl"
+    {
+        "PortraitLightPosition"     "80.00 -28.00 140.00"
+        "PortraitLightAngles"       "12.00 160.00 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "110"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/leshrac.vmat"
+        "PortraitBackgroundColor1"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor2"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor3"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor4"  "0.7 0.9 0.9"
+        "PortraitLightScale"        "3.200000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "325 -20 138"
+                "PortraitAngles"        "355.89 177.83 0.00"
+                "PortraitFOV"           "10"
+            }
+        }
+    }
+    "models/gotham/gotham.vmdl"
+    {
+        "PortraitLightPosition"     "80.00 -28.00 140.00"
+        "PortraitLightAngles"       "12.00 160.00 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "110"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/leshrac.vmat"
+        "PortraitBackgroundColor1"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor2"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor3"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor4"  "0.7 0.9 0.9"
+        "PortraitLightScale"        "3.200000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "325 -20 138"
+                "PortraitAngles"        "355.89 177.83 0.00"
+                "PortraitFOV"           "10"
+            }
+        }
+    }
+    "models/gotham/gotham_game.vmdl"
+    {
+        "PortraitLightPosition"     "80.00 -28.00 140.00"
+        "PortraitLightAngles"       "12.00 160.00 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "110"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/leshrac.vmat"
+        "PortraitBackgroundColor1"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor2"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor3"  "0.7 0.9 0.9"
+        "PortraitBackgroundColor4"  "0.7 0.9 0.9"
+        "PortraitLightScale"        "3.200000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "325 -20 138"
+                "PortraitAngles"        "355.89 177.83 0.00"
+                "PortraitFOV"           "10"
+            }
+        }
+    }
     "models/diddy/diddy.vmdl"
     {
         "PortraitLightPosition"     "8.34 -51.72 127.79"
@@ -2424,6 +2680,70 @@
                 "PortraitPosition"      "325 -20 133"
                 "PortraitAngles"        "355.89 177.83 0.00"
                 "PortraitFOV"           "6"
+            }
+        }
+    }
+    "models/skala/skala.vmdl"
+    {
+        "PortraitLightPosition"     "8.34 -51.72 127.79"
+        "PortraitLightAngles"       "12.96 83.92 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "85"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/bloodseeker.vmat"
+        "PortraitBackgroundColor1"  "0.6 0.0 0.0"
+        "PortraitBackgroundColor2"  "0.6 0.0 0.0"
+        "PortraitBackgroundColor3"  "0.6 0.0 0.0"
+        "PortraitBackgroundColor4"  "0.6 0.0 0.0"
+        "PortraitLightScale"        "4.100000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "300 -45 158"
+                "PortraitAngles"        "0.40 171.43 0.00"
+                "PortraitFOV"           "7.5"
+            }
+        }
+    }
+    "models/skala/skala_game.vmdl"
+    {
+        "PortraitLightPosition"     "8.34 -51.72 127.79"
+        "PortraitLightAngles"       "12.96 83.92 0.00"
+        "PortraitLightFOV"          "51"
+        "PortraitLightDistance"     "85"
+        "PortraitLightColor"        "254 210 218"
+        "PortraitShadowColor"       "93 93 93"
+        "PortraitShadowScale"       "4.025000"
+        "PortraitAmbientColor"      "241 165 97"
+        "PortraitAmbientScale"      "5.000000"
+        "PortraitSpecularColor"     "251 74 84"
+        "PortraitBackgroundTexture" "materials/portraits_card/portrait_backgrounds/bloodseeker.vmat"
+        "PortraitBackgroundColor1"  "0.6 0.0 0.0"
+        "PortraitBackgroundColor2"  "0.6 0.0 0.0"
+        "PortraitBackgroundColor3"  "0.6 0.0 0.0"
+        "PortraitBackgroundColor4"  "0.6 0.0 0.0"
+        "PortraitLightScale"        "4.100000"
+        "PortraitGroundShadowScale" "1.500000"
+        "PortraitAmbientDirection"  "-3.070 17.250 4.660"
+        "PortraitAnimationActivity" "ACT_DOTA_IDLE"
+
+        "cameras"
+        {
+            "default"
+            {
+                "PortraitPosition"      "300 -45 158"
+                "PortraitAngles"        "0.40 171.43 0.00"
+                "PortraitFOV"           "7.5"
             }
         }
     }

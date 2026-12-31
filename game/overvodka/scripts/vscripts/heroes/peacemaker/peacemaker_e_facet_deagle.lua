@@ -43,6 +43,7 @@ end
 
 function modifier_peacemaker_e_facet_deagle:GetModifierPreAttack_CriticalStrike(params)
     if not IsServer() then return end
+    if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 
     local parent = self:GetParent()
     if parent:PassivesDisabled() then
@@ -85,6 +86,7 @@ end
 
 function modifier_peacemaker_e_facet_deagle:OnAttack(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
 
     local parent  = self:GetParent()
     local ability = self:GetAbility()
@@ -146,6 +148,7 @@ end
 
 function modifier_peacemaker_e_facet_deagle:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
 
     local parent  = self:GetParent()
     local ability = self:GetAbility()

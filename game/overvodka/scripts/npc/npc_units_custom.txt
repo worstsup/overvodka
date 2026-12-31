@@ -5744,4 +5744,31 @@
 		"UnitRelationshipClass"     "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
 		"vscripts"                  "units/aura_farmer.lua"
 	}
+
+	"npc_gotham_rook"
+	{
+		"BaseClass"                 "npc_dota_creature"
+		"Model"                     "models/gotham/rook.vmdl"
+		"ModelScale"                "4.0"
+		"Level"                     "1"
+		"HasInventory"              "0"
+		"CanBeDominated"            "0"
+		"IsSummoned"                "1"
+		"AttackCapabilities"        "DOTA_UNIT_CAP_NO_ATTACK"
+		"ArmorPhysical"             "0"
+		"MagicalResistance"         "0"
+		"BountyXP"                  "0"
+		"BountyGoldMin"             "0"
+		"BountyGoldMax"             "0"
+		"BoundsHullName"            "DOTA_HULL_SIZE_HERO"
+		"HealthBarOffset"           "190"
+		"MovementCapabilities"      "DOTA_UNIT_CAP_MOVE_NONE"
+		"StatusHealth"              "12"
+		"StatusHealthRegen"         "0"
+		"StatusMana"                "0"
+		"StatusManaRegen"           "0"
+		"VisionDaytimeRange"        "400"
+		"VisionNighttimeRange"      "400"
+		"UnitRelationshipClass"     "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+	}
 }

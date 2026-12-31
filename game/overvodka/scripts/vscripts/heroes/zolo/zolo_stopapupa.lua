@@ -24,6 +24,7 @@ function zolo_stopapupa:OnOrbImpact( params )
 	if not IsServer() then return end
 	local caster = self:GetCaster()
 	local target = params and params.target
+	if target and not target.IsBuilding then return end -- an item on the ground
 	if not caster or caster:IsNull() or not target or target:IsNull() then return end
 	local duration = self:GetSpecialValueFor( "armor_duration" )
 	local bash = self:GetSpecialValueFor( "ministun_duration" )

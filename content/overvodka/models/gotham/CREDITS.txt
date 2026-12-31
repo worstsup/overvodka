@@ -1,0 +1,34 @@
+GothamChess model: the head was made from a model of another person, everything else is new or taken from the other heroes of this pack.
+
+Head: "3D Rigged Cristiano Ronaldo Al Nassr" by Lean_Lo1786 (@pepito37383), CC BY 4.0
+https://sketchfab.com/3d-models/3d-rigged-cristiano-ronaldo-al-nassr-1424fba6eedb4d54a2621284f149a96c
+Changed a lot: another face shape, textures, glasses, beard and hair.
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+GothamChess sounds: cut and mixed from these recordings.
+
+Music of the edit and the board: "Metaphonk" by Alex-Productions, CC BY 3.0, cut and shortened
+https://onsound.eu/
+Music promoted by https://www.chosic.com/free-music/all/
+https://creativecommons.org/licenses/by/3.0/
+
+Chess pieces: "Chess Pieces Move (Close)" by JJTaynos, CC0
+https://freesound.org/people/JJTaynos/sounds/733927/
+
+Hits, signals: "Impact Sounds" and "Interface Sounds" by Kenney, CC0
+https://kenney.nl/assets/impact-sounds
+https://kenney.nl/assets/interface-sounds
+
+"He sacrifices the ROOK": voice of Levy Rozman (GothamChess), no license is stated
+https://www.myinstants.com/en/instant/he-sacrifices-the-rook-79428/
+
+"Brilliant!": voice of Levy Rozman (GothamChess), no license is stated
+https://www.myinstants.com/en/search/?name=gothamchess ("Brilliant GothamChess")
+
+"Ladies and gentlemen, welcome back": voice of Levy Rozman, from his video "Magnus Carlsen Won't Stop", no license is stated
+https://www.youtube.com/watch?v=EUZG94JzxxU
+
+
+Mate positions of the ultimate: 280 of the 300 are from the open puzzle base of Lichess, CC0
+https://database.lichess.org/#puzzles

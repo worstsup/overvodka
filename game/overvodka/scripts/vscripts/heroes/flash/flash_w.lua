@@ -30,6 +30,7 @@ end
 
 function flash_w:OnOrbImpact( params )
 	if not IsServer() then return end
+	if params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if not params or not params.target or params.target:IsNull() then return end
 	local caster = self:GetCaster()
 	if not caster or caster:IsNull() then return end

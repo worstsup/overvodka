@@ -90,6 +90,7 @@ end
 
 function modifier_golovach_r_fury:GetModifierProcAttack_Feedback( params )
 	if not IsServer() then return end
+	if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if not params or not params.target or params.target:IsNull() then return end
 	if not self.parent or self.parent:IsNull() then return end
 	self:StartIntervalThink( self.timer )

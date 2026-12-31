@@ -937,4 +937,74 @@
 		vsnd_duration = 2.4
 		vsnd_files = [ "sounds/abilities/error_sans_mismatch_pick_preview.vsnd", ]
 	}
+	"skala_start" =
+	{
+			type = "dota_src1_3d"
+			vsnd_files =
+			[
+				"sounds/abilities/skala_start.vsnd",
+			]
+			volume = "4.000000"
+			pitch = "1.000000"
+			soundlevel = "100.000000"
+			distance_max = "10000.000000"
+			event_type = "1.000000"
+			vsnd_duration = 18.74
+		}
+	"artur_start" =
+	{
+			type = "dota_src1_3d"
+			vsnd_files =
+			[
+				"sounds/abilities/artur_start.vsnd",
+			]
+			volume = "4.000000"
+			pitch = "1.000000"
+			soundlevel = "100.000000"
+			distance_max = "10000.000000"
+			event_type = "1.000000"
+			vsnd_duration = 18.74
+		}
+	"hasbulla_start" =
+	{
+			type = "dota_src1_3d"
+			vsnd_files =
+			[
+				"sounds/abilities/hasbulla_v_start.vsnd",
+			]
+			volume = "8.000000"
+			pitch = "1.000000"
+			soundlevel = "100.000000"
+			distance_max = "10000.000000"
+			event_type = "1.000000"
+			vsnd_duration = 2.36
+		}
+	"ronaldo_start" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/ronaldo_start.vsnd",
+		]
+		volume = "4.000000"
+		pitch = "1.000000"
+		soundlevel = "100.000000"
+		distance_max = "10000.000000"
+		event_type = "1.000000"
+		vsnd_duration = 4.2
+	}
+	"gotham_start" =
+	{
+		type = "dota_src1_3d"
+		vsnd_files =
+		[
+			"sounds/abilities/gotham_start.vsnd",
+		]
+		volume = "3.000000"
+		pitch = "1.000000"
+		soundlevel = "100.000000"
+		distance_max = "10000.000000"
+		event_type = "1.000000"
+		vsnd_duration = 2.2
+	}
 }

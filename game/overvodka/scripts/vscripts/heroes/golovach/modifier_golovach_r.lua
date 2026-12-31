@@ -70,6 +70,7 @@ end
 
 function modifier_golovach_r:OnAttackLanded(params)
 	if not IsServer() then return end
+	if params.target and not params.target.IsBuilding then return end -- an item on the ground
 	if not params or not params.attacker or params.attacker:IsNull() or not params.target or params.target:IsNull() then return end
 	local parent = self:GetParent()
 	if not parent or parent:IsNull() or params.attacker ~= parent then return end

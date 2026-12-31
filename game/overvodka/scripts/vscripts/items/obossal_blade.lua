@@ -109,6 +109,7 @@ function modifier_item_obossal_blade:GetModifierAttackRangeBonus()
 end
 
 function modifier_item_obossal_blade:OnAttack(keys)
+	if keys.target and not keys.target.IsBuilding then return end -- an item on the ground
 	if self:GetAbility() and
 	keys.attacker == self:GetParent() and
 	keys.attacker:FindAllModifiersByName(self:GetName())[1] == self and
@@ -129,6 +130,7 @@ function modifier_item_obossal_blade:OnAttack(keys)
 end
 
 function modifier_item_obossal_blade:OnAttackLanded(keys)
+	if keys.target and not keys.target.IsBuilding then return end -- an item on the ground
 	if self:GetAbility() and keys.attacker == self:GetParent() and self.bash_proc then
 		self.bash_proc = false
 		self:GetParent():AddNewModifier(self:GetCaster(), self:GetAbility(), "modifier_item_obossal_blade_internal_cd", {duration = self:GetAbility():GetSpecialValueFor("bash_cooldown")})

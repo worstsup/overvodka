@@ -720,6 +720,27 @@ function EnsurePickHeroMovie(cardPanel, movieSrc)
     moviePanel.style.height = "100%";
 }
 
+// A row holds 16 hero cards with the normal gap. With more heroes in one attribute
+// the gap gets smaller (and then the cards too), so that nobody drops to a second row.
+const PICK_ROW_WIDTH = 1170;
+const PICK_CARD_WIDTH = 63;
+const PICK_CARD_GAP = 5;
+
+function GetPickCardLayout(grid)
+{
+    let longestRow = 1;
+    const categories = grid.FindChildrenWithClassTraverse("HeroCategory");
+    for (let key in categories)
+    {
+        const cards = categories[key].FindChildrenWithClassTraverse("HeroCard").filter(card => card.actuallayoutwidth > 0);
+        longestRow = Math.max(longestRow, cards.length);
+    }
+    const pitch = PICK_ROW_WIDTH / longestRow;
+    const gap = Math.max(1, Math.min(PICK_CARD_GAP, (pitch - PICK_CARD_WIDTH) / 2));
+    const width = Math.min(PICK_CARD_WIDTH, pitch - gap * 2);
+    return { gap: gap.toFixed(1), width: width.toFixed(1) };
+}
+
 function PickIconsStyles()
 {
     RefreshSelectedHeroSkinName();
@@ -727,12 +748,13 @@ function PickIconsStyles()
     // Get all player panels in the pick screen
     let PickIconArray = PreGame.FindChildrenWithClassTraverse("HeroCard")
     const playerID = Players.GetLocalPlayer();
+    const cardLayout = GetPickCardLayout(PreGame);
     for (let key in PickIconArray)
     {
         PickIconArray[key].style.height = "104px"
-        PickIconArray[key].style.width = "63px"
+        PickIconArray[key].style.width = cardLayout.width + "px"
         PickIconArray[key].style.borderRadius = "0%"
-        PickIconArray[key].style.margin = "5px"
+        PickIconArray[key].style.margin = "5px " + cardLayout.gap + "px"
         const heroId = PickIconArray[key].GetAttributeInt("heroid", -1);
         const moviePanel = PickIconArray[key].FindChild("Movie");
         if (IsSpecialHeroSkinEquippedForPlayer(playerID, "npc_dota_hero_morphling") && heroId == 10) {

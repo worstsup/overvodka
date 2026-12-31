@@ -96,6 +96,7 @@ end
 
 function modifier_item_cheaters_glasses_active:GetModifierProcAttack_BonusDamage_Physical(params)
     if not IsServer() then return end
+    if IsServer() and params.target and not params.target.IsBuilding then return end -- an item on the ground
     if self.attack_consumed then return 0 end
     if params.attacker ~= self.parent then return end
     if params.record ~= self.attack_record then return end

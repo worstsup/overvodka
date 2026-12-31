@@ -85,6 +85,7 @@ end
 
 function modifier_stray_q_asu:OnAttackLanded( params )
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     local ability = self:GetAbility()
     local target = params.target

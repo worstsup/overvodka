@@ -543,6 +543,8 @@ function overvodka_car_hook:OnProjectileHit_ExtraData(target, location, extraDat
         return true
     end
 
+    -- a hero who drives a taxi can not be pulled, so the hook stops the taxi first
+    target:RemoveModifierByName("modifier_artur_w")
     target:EmitSound("Item.Harpoon.Target")
     target:AddNewModifier(car, self, "modifier_overvodka_car_hand_pull", {
         car_entindex = car:entindex(),

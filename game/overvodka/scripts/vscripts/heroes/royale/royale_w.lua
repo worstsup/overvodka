@@ -215,6 +215,7 @@ end
 
 function modifier_facet_royale_goblin:OnAttackLanded(params)
     if not IsServer() then return end
+    if params.target and not params.target.IsBuilding then return end -- an item on the ground
     local parent = self:GetParent()
     local target = params.target
     local caster = self:GetCaster()

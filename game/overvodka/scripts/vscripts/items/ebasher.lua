@@ -37,6 +37,7 @@ function modifier_item_ebasher:GetModifierPreAttack_BonusDamage()
 end
 
 function modifier_item_ebasher:OnAttack(keys)
+	if keys.target and not keys.target.IsBuilding then return end -- an item on the ground
 	if self:GetAbility() and
 	keys.attacker == self:GetParent() and
 	keys.attacker:FindAllModifiersByName(self:GetName())[1] == self and
@@ -58,6 +59,7 @@ function modifier_item_ebasher:OnAttack(keys)
 end
 
 function modifier_item_ebasher:OnAttackLanded(keys)
+	if keys.target and not keys.target.IsBuilding then return end -- an item on the ground
 	if self:GetAbility() and keys.attacker == self:GetParent() and self.bash_proc then
 		self.bash_proc = false
 		self:GetAbility():UseResources(false, false, false, true)

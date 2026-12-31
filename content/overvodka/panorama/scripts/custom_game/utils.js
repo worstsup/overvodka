@@ -590,6 +590,26 @@ function GetOvervodkaHeroName(HeroName){
     {
         OvervodkaName = "npc_dota_hero_zhenya"
     }
+    if (HeroName == "npc_dota_hero_windrunner")
+    {
+        OvervodkaName = "npc_dota_hero_ronaldo"
+    }
+    if (HeroName == "npc_dota_hero_dark_seer")
+    {
+        OvervodkaName = "npc_dota_hero_gotham"
+    }
+    if (HeroName == "npc_dota_hero_marci")
+    {
+        OvervodkaName = "npc_dota_hero_hasbulla"
+    }
+    if (HeroName == "npc_dota_hero_silencer")
+    {
+        OvervodkaName = "npc_dota_hero_artur"
+    }
+    if (HeroName == "npc_dota_hero_sven")
+    {
+        OvervodkaName = "npc_dota_hero_skala"
+    }
     if (HeroName == "npc_dota_hero_phantom_lancer")
     {
         OvervodkaName = "npc_dota_hero_kolyan"

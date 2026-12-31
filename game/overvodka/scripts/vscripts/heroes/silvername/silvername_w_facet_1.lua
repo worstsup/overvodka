@@ -260,6 +260,7 @@ end
 
 function modifier_silvername_w_facet_1_boost:OnAttackLanded(keys)
 	if not IsServer() then return end
+	if keys.target and not keys.target.IsBuilding then return end -- an item on the ground
 	if self.gold_stolen then return end
 	if keys.attacker ~= self.parent then return end
 	

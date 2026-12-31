@@ -157,6 +157,7 @@ end
 
 function modifier_item_shemelis:OnAttackLanded(params)
 	if not IsServer() then return end
+	if params.target and not params.target.IsBuilding then return end -- an item on the ground
 	local attacker = self:GetParent()
 	if params.attacker ~= attacker then return end
 	if params.target:IsWard() then return end

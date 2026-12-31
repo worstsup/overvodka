@@ -3,6 +3,7 @@
         <include src="file://{resources}/scripts/custom_game/utils.js" />
         <include src="file://{resources}/scripts/custom_game/player_hud.js" />
         <include src="file://{resources}/scripts/custom_game/ability_gold_cost.js" />
+        <include src="file://{resources}/scripts/custom_game/artur_item_tooltip.js" />
         <include src="file://{resources}/scripts/custom_game/cooldowns.js" />
     </scripts>
     <styles>
